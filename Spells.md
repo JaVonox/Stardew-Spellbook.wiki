@@ -1,4 +1,4 @@
-Spells:
+## Spells
 
 | Spell | Type | Level | Rune Cost | Effect Description | Base Avg Damage | XP per Cast |
 | --- | --- | --- | --- | --- | --- | --- |
