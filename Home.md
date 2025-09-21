@@ -1,1 +1,1 @@
-Welcome to the Stardew-Spellbook wiki! Currently under construction!
+Welcome to the Stardew-Spellbook wiki! See the sidebar to find what you're looking for!
