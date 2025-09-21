@@ -1,3 +1,4 @@
+# Drops
 ## Big Slime
 
 | Item | Drop Amount | Drop Rate |
@@ -262,3 +263,15 @@
 | --- | --- | --- |
 | Earth Rune Pack | 1 | 1/5 |
 | Cosmic Rune | 10 | 1/5 |
+
+# Undead Monsters
+
+The following monsters are classified as undead, so any damage dealt to them via crumble undead or demonbane will be multiplied. Additionally, in the case of the mummy, a hit with these undead-killing spells can be used to fully kill it, as if an explosive was used.
+
+* Ghost
+* Carbon Ghost
+* Skeleton
+* Skeleton Mage
+* Skeleton Warrior
+* Mummy
+* Putrid Ghost
