@@ -3,7 +3,7 @@
 ## Level 0 Spells
 
 ### Valley Teleport
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/ValleyTeleport.png)
 |||
 | --- | --- |
 | Type | Teleport |
@@ -15,7 +15,7 @@
 Your first teleport spell, teleports you right outside Pierre's store. Can't be used if you're inside a festival zone or if there is a festival in the town square on the day you cast it.
 
 ### Wind Strike
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/WindStrike.png)
 |||
 | --- | --- |
 | Type | Combat |
@@ -30,7 +30,7 @@ Your first combat spell. Weak but cheap, needs a battlestaff to cast (If you hav
 ## Level 1 Spells
 
 ### Superheat Item
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/SuperheatItem.png)
 |||
 | --- | --- |
 | Type | Alchemy |
@@ -43,7 +43,7 @@ Your first combat spell. Weak but cheap, needs a battlestaff to cast (If you hav
 Acts as a pocket furnace with an extra cost and no wait time, with the added bonus of allowing you to smelt wood into coal at a rate of 5 wood per coal.
 
 ### Humidify
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/Humidify.png)
 |||
 | --- | --- |
 | Type | AOE |
@@ -57,7 +57,7 @@ An AOE spell that waters all unwatered tilled tiles in a 10x10 area around you
 ## Level 2 Spells
 
 ### Water Bolt
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/WaterBolt.png)
 |||
 | --- | --- |
 | Type | Combat |
@@ -70,7 +70,7 @@ An AOE spell that waters all unwatered tilled tiles in a 10x10 area around you
 An intermediate spell using water runes. Far stronger than wind strike but at the cost of double the amount of chaos runes.
 
 ### Caves Teleport
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/CavesTeleport.png)
 |||
 | --- | --- |
 | Type | Teleport |
@@ -84,7 +84,7 @@ Teleports you outside the mines in pelican town. Can't be used in a festival or 
 ## Level 3 Spells
 
 ### Vile Vigour
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/Vile.png)
 |||
 | --- | --- |
 | Type | Misc |
@@ -96,7 +96,7 @@ Teleports you outside the mines in pelican town. Can't be used in a festival or 
 Trades 1/3rd of your health for energy. Can't be used if the spell would kill you. Overheal health is not included as part of the max health calculation.
 
 ### Bake Pie
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/BakePie.png)
 |||
 | --- | --- |
 | Type | Misc |
@@ -108,7 +108,7 @@ Trades 1/3rd of your health for energy. Can't be used if the spell would kill yo
 Creates a random cooking item from your list of known recipes, using up the ingredients in your inventory. Won't cast if you can't make anything with your held ingredients.
 
 ### Plank Make
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/PlankMake.png)
 |||
 | --- | --- |
 | Type | Alchemy |
@@ -123,7 +123,7 @@ Turns 15 wood into 1 hardwood and 1 hardwood into 15 wood. Also can uncraft any 
 ## Level 4 Spells
 
 ### Farm Teleport
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/FarmTeleport.png)
 |||
 | --- | --- |
 | Type | Teleport |
@@ -135,7 +135,7 @@ Turns 15 wood into 1 hardwood and 1 hardwood into 15 wood. Also can uncraft any 
 An extremely useful teleport spell that transports you right outside the front door of your main farm building. Cannot be used in festivals.
 
 ### Enchant Ruby Bolt
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/EnchantRuby.png)
 |||
 | --- | --- |
 | Type | Alchemy |
@@ -166,7 +166,7 @@ Converts certain stones into fire orbs, which deal 15 damage on contact and then
 | Cinder Shard | 15 |
 
 ### Crumble Undead
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/CrumbleUndead.png)
 |||
 | --- | --- |
 | Type | Combat |
@@ -181,7 +181,7 @@ hits for less damage than other spells you have access to, but does additional d
 ## Level 5 Spells
 
 ### Desert Teleport
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/DesertTeleport.png)
 |||
 | --- | --- |
 | Type | Teleport |
@@ -193,7 +193,7 @@ hits for less damage than other spells you have access to, but does additional d
 Teleports you into the desert, provided you've unlocked the bus. Can't be used to teleport out of festivals or into festival areas, with the exception of passive festivals like the desert festival.
 
 ### Low Level Alchemy
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/LowAlch.png)
 |||
 | --- | --- |
 | Type | Alchemy |
@@ -208,7 +208,7 @@ Turns an item into money at 110% the rate you would get for selling it in the sh
 ## Level 6 Spells
 
 ### Cure Plant
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/CurePlant.png)
 |||
 | --- | --- |
 | Type | AOE |
@@ -220,7 +220,7 @@ Turns an item into money at 110% the rate you would get for selling it in the sh
 Replaces any dead crops with a random crop seed from the mixed seeds list for the current season - effectively the same as planting a mixed seed over every dead crop. Best used at the start of a season. 
 
 ### Dark Lure
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/DarkLure.png)
 |||
 | --- | --- |
 | Type | Misc |
@@ -232,7 +232,7 @@ Replaces any dead crops with a random crop seed from the mixed seeds list for th
 Functions identically to monster musk, with the added bonus that it makes monsters more likely to target you over others.
 
 ### Earth Blast
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/EarthBlast.png)
 |||
 | --- | --- |
 | Type | Combat |
@@ -247,7 +247,7 @@ Your first death rune combat spell. Strong but expensive, due to the rarity of d
 ## Level 7 Spells
 
 ### Ginger Island Teleport
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/GingerIslandTeleport.png)
 |||
 | --- | --- |
 | Type | Teleport |
@@ -259,7 +259,7 @@ Your first death rune combat spell. Strong but expensive, due to the rarity of d
 Teleports you to ginger island, if you have unlocked it via willy's boat. This cannot be used to teleport out of festivals or into a festival, if one were to be active at ginger island. 
 
 ### Charge
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/Charge.png)
 |||
 | --- | --- |
 | Type | Misc |
@@ -273,7 +273,7 @@ All combat spells now fire three projectiles, with the two additional projectile
 ## Level 8 Spells
 
 ### High Level Alchemy
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/HighAlch.png)
 |||
 | --- | --- |
 | Type | Alchemy |
@@ -286,7 +286,7 @@ All combat spells now fire three projectiles, with the two additional projectile
 Sells any item that can be sold in the shipping bin at 150% markup, which is applied multiplicatively with other sell price modifiers - like profession perks. Money is given immediately, but the spell cannot be used to sell items that cannot be sold in the shipping bin or are runes. Items sold this way do not count towards the list of items shipped.
 
 ### Enchant Emerald Bolt
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/EnchantEmerald.png)
 |||
 | --- | --- |
 | Type | Alchemy |
@@ -315,7 +315,7 @@ Converts green stones into Earth Orbs - a powerful and explosive slingshot ammo 
 | Omni Geode | 10 |
 
 ### Fire Wave
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/FireWave.png)
 |||
 | --- | --- |
 | Type | Combat |
@@ -330,7 +330,7 @@ Your strongest basic spell - with a high cost but a very high damage output, esp
 ## Level 9 Spells
 
 ### Demonbane
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/Demonbane.png)
 |||
 | --- | --- |
 | Type | Combat |
@@ -345,7 +345,7 @@ Another Undead-killing spell, this time dealing double damage against undead ene
 ## Level 10 Spells
 
 ### Blood Barrage
-
+![](https://github.com/JaVonox/Stardew-Spellbook/blob/main/ListingItems/WikiImages/Spells/BloodBarr.png)
 |||
 | --- | --- |
 | Type | Combat |
