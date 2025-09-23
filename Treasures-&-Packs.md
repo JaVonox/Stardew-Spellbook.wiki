@@ -1,7 +1,7 @@
 # Geodes
 
 ## Elemental Geode
-
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/ElementalGeode.png)
 | Item Name | Amount Range | Drop Rate |
 | --- | --- | --- |
 | Air Rune | 10-12 | 1/7.2 |
@@ -26,6 +26,7 @@
 | Fire Rune | 1/4.1 |
 
 ## Catalytic Geode
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/CatalyticGeode.png)
 | Item Name | Amount Range | Drop Rate |
 | --- | --- | --- |
 | Law Rune | 10-15 | 1/6.6 |
@@ -52,6 +53,7 @@
 # Caskets
 
 ## Easy Casket
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/EasyCasket.png)
 | Item Name | Type | Amount Range | Drop Rate |
 | --- | --- | --- | --- |
 | Elemental Geode | Geode | 5-10 | 1/12.8 |
@@ -71,6 +73,7 @@
 | Hard Casket | 1/77 |
 
 ## Hard Casket
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/HardCasket.png)
 | Item Name | Type | Amount Range | Drop Rate |
 | --- | --- | --- | --- |
 | Elemental Geode | Geode | 10-15 | 1/9.6 |
@@ -100,6 +103,7 @@
 | Barrows Casket | 1/48 |
 
 ## Barrows Casket
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/BarrowsCasket.png)
 | Item Name | Type | Amount Range | Drop Rate |
 | --- | --- | --- | --- |
 | Saradomin Brew (Normal Quality) | Consumable | 2-6 | 1/24 |
@@ -118,6 +122,7 @@
 | Any High Level Staff | 1/2.4 |
 
 # Packs
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/AirPack.png)![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/WaterPack.png)![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/EarthPack.png)![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/FirePack.png)![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/ChaosPack.png)![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/DeathPack.png)
 
 All packs follow the same chance grid
 
