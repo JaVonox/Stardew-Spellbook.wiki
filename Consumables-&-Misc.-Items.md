@@ -1,7 +1,7 @@
 # Consumables
 
 ## Guthix Rest
-
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/GuthixRest.png)
 | | |
 |---|---|
 |Description|A relaxing cup of tea that restores some health. Can heal over your maximum health|
@@ -12,7 +12,7 @@
 |Creation Time| 5000 |
 
 ## Saradomin Brew
-
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/SaraBrew.png)
 | | |
 |---|---|
 |Description|A relaxing cup of tea that restores a lot of health. Can heal over your maximum health|
@@ -23,7 +23,7 @@
 |Creation Time| 6000 |
 
 ## Hunters Potion
-
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/HunterPot.png)
 | | |
 |---|---|
 |Description|A potion that imbues the user with the power of a hunter. Adds a second smaller bar to fishing that gives 1.5x progress|
@@ -35,7 +35,7 @@
 |Alternate Sources|Hard Caskets|
 
 ## Battlemage Potion
-
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/BattlemagePot.png)
 | | |
 |---|---|
 |Description|A potion that imbues the user with the power of a battlemage. Combat spells have a 10% chance of costing no runes. Spells cast with no cost grant no experience|
@@ -49,6 +49,7 @@
 # Misc Items
 
 ## Harralander Dye
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/HarDye.png)
 | | |
 | --- | --- |
 | Description | A green dye made from harralander. Prized by artists|
@@ -58,6 +59,7 @@
 | Creation Time | 4000 |
 
 ## Lantadyme Dye
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/LantDye.png)
 | | |
 | --- | --- |
 | Description | A blue dye made from lantadyme. Prized by artists|
