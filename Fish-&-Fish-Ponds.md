@@ -1,7 +1,7 @@
 # Fish
 
 ## Karambwanji
-
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/Karambwanji.png)
 ### Fishing Data 
 |||
 | --- | --- |
@@ -46,7 +46,7 @@
 | 8 | Pizza | 2-4 |
 
 ## Monkfish
-
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/Monkfish.png)
 ### Fishing Data 
 |||
 | --- | --- |
@@ -90,7 +90,7 @@
 | 8 | Easy Casket | 1 |
 
 ## Manta Ray
-
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/Mantaray.png)
 ### Fishing Data 
 |||
 | --- | --- |
@@ -131,7 +131,7 @@
 | 8 | Easy Casket | 1 |
 
 ## Sword Fish
-
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/Swordfish.png)
 ### Fishing Data 
 |||
 | --- | --- |
