@@ -1,7 +1,7 @@
 # Crops
 
 ## Harralander
-
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/HarSeed.png)![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/Har.png)
 |||
 |---|---|
 |Description |A herb that naturally grows in rocky crevices, named for its destructive nature|
@@ -19,7 +19,7 @@
 |Used in Crafting| Hunter Potion|
 
 ## Lantadyme
-
+![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/LantSeed.png)![](https://raw.githubusercontent.com/JaVonox/Stardew-Spellbook/refs/heads/main/ListingItems/WikiImages/Items/Lant.png)
 |||
 |---|---|
 |Description |A herb that is said to resemble eyes when in bloom|
